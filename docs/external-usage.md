@@ -5,7 +5,7 @@ This repository contains a small set of Claude Code skills. You can use them in 
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER_UNSET/dotfiles-856e6f61/master/scripts/install-skills.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alicegray1920/dotfiles-856e6f61/master/scripts/install-skills.sh | bash
 ```
 
 The script downloads each `SKILL.md` to `~/.claude/skills/<skill-name>/`. It does not change any other files.
