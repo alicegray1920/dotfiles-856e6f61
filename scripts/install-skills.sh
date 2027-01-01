@@ -2,7 +2,7 @@
 # Install the skills in this repository to ~/.claude/skills.
 set -euo pipefail
 
-REPO="OWNER_UNSET/dotfiles-856e6f61"
+REPO="alicegray1920/dotfiles-856e6f61"
 BRANCH="master"
 BASE_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/skills"
 TARGET="${HOME}/.claude/skills"
